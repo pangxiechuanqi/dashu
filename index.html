@@ -6,12 +6,12 @@
 <style>
 @font-face{
   font-family:"Source Han Serif CN";
-  src:url("assets/fonts/source-han-serif-cn-semi-bold.woff2") format("woff2");
+  src:url("assets/fonts/source-han-serif-cn-semi-bold.otf") format("opentype");
   font-weight:600;font-style:normal;font-display:swap;
 }
 @font-face{
   font-family:"Source Han Sans SC VF";
-  src:url("assets/fonts/source-han-sans-sc-vf.woff2") format("woff2");
+  src:url("assets/fonts/source-han-sans-sc-vf.otf") format("opentype");
   font-weight:250 900;font-style:normal;font-display:swap;
 }
 @font-face{
@@ -36,7 +36,7 @@ body{
 }
 /* 超出画面比例的部分用同一张背景延展，避免露黑边 */
 .bg-fill{position:fixed;inset:0;
-  background:#05070a url("assets/bg.jpg") center/cover no-repeat;
+  background:#05070a url("assets/images/bg.png") center/cover no-repeat;
   opacity:.92;}
 a{text-decoration:none;color:inherit;}
 button{font-family:inherit;border:0;background:none;cursor:pointer;color:inherit;}
@@ -49,7 +49,7 @@ button{font-family:inherit;border:0;background:none;cursor:pointer;color:inherit
 }
 
 /* ---------- 背景 ---------- */
-.bg{position:absolute;inset:0;background:url("assets/bg.jpg") center 32%/cover no-repeat;}
+.bg{position:absolute;inset:0;background:url("assets/images/bg.png") center 32%/cover no-repeat;}
 .veil{position:absolute;inset:0;background:
   radial-gradient(120% 82% at 50% 44%,rgba(6,8,10,.18) 0%,rgba(4,5,7,.80) 60%,rgba(3,4,6,.97) 100%),
   linear-gradient(180deg,rgba(4,6,8,.72) 0%,rgba(4,6,8,.10) 26%,rgba(3,4,6,.55) 74%,rgba(3,4,6,.96) 100%);}
@@ -312,53 +312,24 @@ button{font-family:inherit;border:0;background:none;cursor:pointer;color:inherit
 
         <article class="card">
           <div class="thumb">
-            <img src="assets/v5-fugu.jpg" alt="复古1.76">
+            <img src="assets/images/v5-fugu.png" alt="我本沉默 血月传说">
             <div class="thumb-veil"></div>
             <div class="idx">01</div>
             <div class="ribbon" data-new="1"><span>新区</span></div>
           </div>
           <div class="body">
-            <h2>复古 1.76 · 经典永恒</h2>
+            <h2>我本沉默 · 血月传说</h2>
             <div class="tags"><span>复古三职业</span><span>无商城</span><span>散人</span></div>
-            <p class="meta">周五 <b>20:00</b> 开区 · 在线 3102</p>
+            <p class="meta">每天开 <b>三个区</b> · 在线 3102</p>
             <div class="card-foot">
-              <a class="dl" href="downloads/176-client.zip" data-file="176-client.zip">
+              <a class="dl" href="downloads/血月沉默.rar" data-file="血月沉默.rar">
                 <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11"/><path d="M7 11l5 5 5-5"/><path d="M5 20h14"/></svg>
                 下载登陆器
               </a>
-              <div class="sub"><a href="downloads/176-patch.zip">补丁</a><i>|</i><a href="downloads/176-full.zip">完整客户端</a></div>
+              <div class="sub"><a href="downloads/血月沉默.rar">补丁</a><i>|</i><a href="downloads/血月沉默.rar">完整客户端</a></div>
             </div>
           </div>
         </article>
-
-        <article class="card">
-          <div class="thumb">
-            <img src="assets/v2-huolong.jpg" alt="火龙觉醒">
-            <div class="thumb-veil"></div>
-            <div class="idx">02</div>
-            <div class="ribbon" data-new="1"><span>新区</span></div>
-          </div>
-          <div class="body">
-            <h2>火龙觉醒 · 1.85</h2>
-            <div class="tags"><span>火龙</span><span>攻速</span><span>沙巴克</span></div>
-            <p class="meta">今晚 <b>21:00</b> 开区 · 在线 2043</p>
-            <div class="card-foot">
-              <a class="dl" href="downloads/185-client.zip" data-file="185-client.zip">
-                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11"/><path d="M7 11l5 5 5-5"/><path d="M5 20h14"/></svg>
-                下载登陆器
-              </a>
-              <div class="sub"><a href="downloads/185-patch.zip">补丁</a><i>|</i><a href="downloads/185-full.zip">完整客户端</a></div>
-            </div>
-          </div>
-        </article>
-
-        
-
-        
-
-        
-
-        
 
       </div>
     </div>
@@ -435,17 +406,10 @@ button{font-family:inherit;border:0;background:none;cursor:pointer;color:inherit
       </div>
       <div class="ap-row">
         <input class="sw" type="checkbox" data-card="0" checked>
-        <span class="nm">复古 1.76</span>
+        <span class="nm">我本沉默 · 血月传说</span>
         <input class="txt" data-card="0" value="新区" maxlength="4">
         <select class="fnt" data-card="0"><option value="serif" selected>宋体</option><option value="sans">黑体</option><option value="kai">楷书</option><option value="xing">行书</option></select>
         <select class="sz" data-card="0"><option value="13">小</option><option value="15" selected>中</option><option value="18">大</option></select>
-      </div>
-      <div class="ap-row">
-        <input class="sw" type="checkbox" data-card="1" checked>
-        <span class="nm">火龙觉醒 · 1.85</span>
-        <input class="txt" data-card="1" value="新区" maxlength="4">
-        <select class="fnt" data-card="1"><option value="serif" selected>宋体</option><option value="sans">黑体</option><option value="kai">楷书</option><option value="xing">行书</option></select>
-        <select class="sz" data-card="1"><option value="13">小</option><option value="15" selected>中</option><option value="18">大</option></select>
       </div>
       
       
@@ -478,6 +442,7 @@ button{font-family:inherit;border:0;background:none;cursor:pointer;color:inherit
 
   function render(){
     track.style.transform = 'translateX(' + (-index * STEP) + 'px)';
+    track.style.justifyContent = cards.length > PER_VIEW ? 'flex-start' : 'center';
     prev.disabled = index <= 0;
     next.disabled = index >= maxIndex;
     // 版本数不超过一屏时收起箭头，加到第三个会自动出现
